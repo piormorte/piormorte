@@ -51,6 +51,16 @@ Does the first ten minutes of a reported-phishing ticket: reads the `.eml`, scor
 
 `Email Security` `Phishing Analysis` `Python` `Incident Response` `MITRE ATT&CK`
 
+### [IOC Enricher](https://github.com/piormorte/ioc-enricher) · threat intel CLI
+
+Paste an alert or a threat report; get every indicator in it checked against five threat-intel sources, one verdict each.
+
+- extracts and refangs URLs, domains, IPs, hashes, emails and CVEs, filtering the usual false positives (paths, file names, code)
+- enriches with **VirusTotal, AbuseIPDB, GreyNoise, Shodan InternetDB and ThreatFox**, with rate limiting and a local cache
+- outputs a ticket-ready Markdown table, JSON or a **Splunk lookup**; no dependencies; 83 offline tests in CI
+
+`Threat Intelligence` `IOC Enrichment` `Python` `Splunk` `VirusTotal`
+
 ### [Mini SOC Lab](https://github.com/piormorte/mini-soc-lab) · detection engineering
 
 A SOC pipeline in Python: synthetic authentication telemetry → normalization → correlation rules → SOC web console.
