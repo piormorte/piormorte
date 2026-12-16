@@ -41,6 +41,16 @@ Windows detection rules managed like software: every push lints, tests and conve
 
 `Sigma` `Detection Engineering` `pySigma` `Splunk` `GitHub Actions` `Python` `MITRE ATT&CK`
 
+### [Phishing Triage](https://github.com/piormorte/phishing-triage) · email analysis CLI
+
+Does the first ten minutes of a reported-phishing ticket: reads the `.eml`, scores what it finds and writes a ticket-ready report.
+
+- checks **SPF/DKIM/DMARC**, Reply-To and display-name spoofing, look-alike and mismatched links, risky attachments
+- findings mapped to **MITRE ATT&CK**, defanged IOCs, Markdown or JSON output, optional **VirusTotal / AbuseIPDB** lookups
+- never visits links or opens attachments; no dependencies; 55 offline tests in CI
+
+`Email Security` `Phishing Analysis` `Python` `Incident Response` `MITRE ATT&CK`
+
 ### [Mini SOC Lab](https://github.com/piormorte/mini-soc-lab) · detection engineering
 
 A SOC pipeline in Python: synthetic authentication telemetry → normalization → correlation rules → SOC web console.
