@@ -31,6 +31,16 @@ A home SOC lab: Windows telemetry goes through a **Splunk Universal Forwarder** 
 
 `Splunk` `SPL` `SIEM` `Windows Event Logs` `Sysmon` `MITRE ATT&CK` `Docker`
 
+### [Detection as Code](https://github.com/piormorte/detection-as-code) · Sigma rules with CI
+
+Windows detection rules managed like software: every push lints, tests and converts them automatically.
+
+- 12 **Sigma** rules across execution, persistence, credential access, stealth and impact, mapped to **MITRE ATT&CK v20**
+- each rule is unit-tested against attack events that must match and benign events that must not (150+ tests)
+- GitHub Actions converts the rules to **Splunk SPL** and publishes an **ATT&CK Navigator** coverage layer
+
+`Sigma` `Detection Engineering` `pySigma` `Splunk` `GitHub Actions` `Python` `MITRE ATT&CK`
+
 ### [Mini SOC Lab](https://github.com/piormorte/mini-soc-lab) · detection engineering
 
 A SOC pipeline in Python: synthetic authentication telemetry → normalization → correlation rules → SOC web console.
