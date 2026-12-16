@@ -1,180 +1,72 @@
 <div align="center">
 
-<p align="center">
-  <img src="./header.svg " width="700">
-</p>
+<img src="./header.svg" width="700" alt="Yuri Martins: SOC & Blue Team">
 
-### `Cybersecurity` · `Blue Team` · `SOC` · `AppSec` · `Linux` · `Networking`
+### SOC Analyst (Junior) · Blue & Purple Team · Detection Engineering · Python
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=21&pause=1000&color=00FF9C&center=true&vCenter=true&width=850&lines=Cybersecurity;Blue+Team+%7C+SOC+%7C+AppSec;Python+%7C+Linux+%7C+Networking;Build+fast.+Think+secure.+Repeat." alt="Typing SVG" />
+Cybersecurity student at **FIAP** · **Top 6%** on TryHackMe · Based in Brazil, open to remote work and relocation to Europe
 
-<br>
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/piormorte)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yuri-martins-581500431/)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-C11111?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/piormorte)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yuri%20Martins-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yuri-martins-581500431/)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-Top%206%25-C11111?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/piormorte)
 
 </div>
 
 ---
 
-# 📚 Studies
+## 👋 About me
 
-> **Minha base de estudos em Cybersecurity** — fundamentos, ferramentas, laboratórios, write-ups e documentação técnica organizada por área.
+I'm a cybersecurity student focused on **Security Operations (SOC), Blue Team and Purple Team** work, with a background in software development.
 
-<div align="center">
+I learn by building: I study an attack in a lab, then write the detection for it, document the investigation and turn the lesson into a project. Knowing how software is built helps me understand how it fails, how it gets abused and how to spot that in the logs.
 
-[![Studies](https://img.shields.io/badge/📚%20Studies-Cybersecurity-0A66C2?style=for-the-badge)](https://github.com/piormorte/studies)
-[![Mini SOC Lab](https://img.shields.io/badge/🛡️%20Mini%20SOC%20Lab-Project-111111?style=for-the-badge)](https://github.com/piormorte/mini-soc-lab)
+## 🛡️ Featured projects
 
-</div>
+### [Mini SOC Lab](https://github.com/piormorte/mini-soc-lab) · detection engineering
 
-### O que você vai encontrar
+A SOC pipeline in Python: synthetic authentication telemetry → normalization → correlation rules → SOC web console.
 
-```text
-Networking · Linux · Nmap · Web Security
-Burp Suite · Wireshark · Cryptography
-Windows · Active Directory · Exploitation
-Blue Team · SOC · Splunk · OSINT
-Git Security · TryHackMe
-```
+- 3 detection rules mapped to **MITRE ATT&CK** (T1110 Brute Force, T1078 Valid Accounts)
+- real-time Flask dashboard with alerts, severity and top sources
+- investigation playbook, unit tests and CI with GitHub Actions
 
-🔗 **[Acessar meus Studies →](https://github.com/piormorte/studies)**
+`Python` `Flask` `Detection Engineering` `Log Analysis` `MITRE ATT&CK`
 
----
+### [Liner](https://github.com/piormorte/spotifywrapper) · privacy-first web app
 
-## `$ whoami`
+A local-first PWA that analyzes a user's full music listening history from their own data export. **All processing happens in the browser: no data leaves the device.**
 
-Sou desenvolvedor **Fullstack em transição para Cybersecurity**, com foco atual em **Blue Team, SOC e segurança de aplicações**.
+- written in TypeScript with a strict module structure
+- unit tests (Vitest), end-to-end tests (Playwright, desktop and mobile) and a load test with 520k records
+- CI pipeline (format, lint, typecheck, tests, build) and documented security headers and privacy model
 
-Meu objetivo é unir **engenharia de software + cibersegurança**, usando a perspectiva ofensiva para melhorar prevenção, detecção e resposta.
+`TypeScript` `PWA` `Testing` `CI/CD` `Privacy by design`
 
-Não penso apenas em:
+### [Cybersecurity Knowledge Base](https://github.com/piormorte/studies) · hands-on study notes
 
-```text
-"Como faço essa feature funcionar?"
-```
+Structured notes from my lab work: **76+ documented TryHackMe rooms** and 15 areas, including Splunk, Wireshark, Blue Team, Windows Security / Active Directory, Networking, Linux, Web Security and OSINT. Each topic connects **attack → impact → detection → mitigation**.
 
-Também penso em:
+## 🧰 Skills
 
-```text
-"Como essa feature pode falhar ou ser explorada?"
-"Quais dados ela expõe?"
-"Como detectar um abuso?"
-"Como posso reduzir o risco desde o desenvolvimento?"
-```
+| Area | Tools and topics |
+|---|---|
+| **SOC / Blue Team** | Splunk · SIEM · log analysis · alert triage · incident response · threat intelligence · MITRE ATT&CK |
+| **Network security** | Wireshark · TCP/IP · DNS · Nmap · traffic analysis |
+| **Systems** | Linux · Windows · Active Directory basics · Bash · PowerShell |
+| **Offensive fundamentals** | Burp Suite · OWASP Top 10 · vulnerability assessment · CTFs in authorized labs |
+| **Development** | Python · Flask · FastAPI · TypeScript · React · Node.js · PostgreSQL · Git |
+| **Privacy** | LGPD / GDPR fundamentals |
 
-Minha filosofia:
+## 📜 Certifications and training
 
-> **Build fast. Think secure. Defend by design.**
+- **Google IT Support Professional Certificate**: in progress
+- **Atuação do Encarregado na LGPD** (Data Protection Officer role under Brazil's LGPD): Enap, 15h
+- **TryHackMe**: top 6% globally, 78 rooms completed
 
----
-
-# 🧩 Core Skills
-
-<table>
-<tr>
-
-<td width="33%" valign="top">
-
-### 🛡️ Blue Team / SOC
-
-<img src="https://skillicons.dev/icons?i=linux,python,bash" />
-
-<br><br>
-
-```text
-Log Analysis
-SIEM / Splunk
-Incident Response
-Digital Forensics
-Threat Detection
-Security Monitoring
-```
-
-</td>
-
-<td width="33%" valign="top">
-
-### 🌐 Web / AppSec
-
-<img src="https://skillicons.dev/icons?i=html,css,js,python" />
-
-<br><br>
-
-```text
-OWASP Top 10
-HTTP
-Burp Suite
-Web Security
-Secure Coding
-Authentication
-Authorization
-```
-
-</td>
-
-<td width="33%" valign="top">
-
-### 💻 Engineering
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,java,git,github" />
-
-<br><br>
-
-```text
-Frontend
-Backend
-REST APIs
-Git / GitHub
-Software Engineering
-Automation
-```
-
-</td>
-
-</tr>
-</table>
-
----
-
-# 🧪 Security Projects
-
-### 🛡️ Mini SOC Lab
-
-Projeto defensivo em Python que analisa eventos de autenticação e gera alertas para padrões de **brute force**, **login após múltiplas falhas** e **alvos administrativos**.
-
-**Stack:** Python · Linux · Blue Team · Log Analysis
-
-🔗 **[Ver projeto →](https://github.com/piormorte/mini-soc-lab)**
-
----
-
-# 🎯 TryHackMe
-
-Estudo segurança ofensiva em **CTFs, laboratórios e ambientes autorizados**, usando esses exercícios para fortalecer fundamentos e raciocínio de investigação.
-
-```text
-Networking
-Linux / Windows
-Web Security
-Nmap / Burp / Wireshark
-Cryptography
-Metasploit
-Blue Team / SOC
-Splunk
-Digital Forensics
-```
-
-🔗 **[Ver documentação das rooms →](https://github.com/piormorte/studies/tree/main/tryhackme)**
-
----
-
-# 🧠 Learning Method
+## 🔬 How I learn
 
 ```text
 01  Learn the concept
-02  Reproduce it in a lab
+02  Reproduce it in an authorized lab
 03  Document the evidence
 04  Understand the why
 05  Connect attack → impact → detection → mitigation
@@ -183,65 +75,8 @@ Digital Forensics
 
 ---
 
-# 📊 GitHub
-
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=piormorte&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-# 🐍 Contributions
-
-<div align="center">
-
-<img src="https://github.com/platane/snk/raw/output/github-contribution-grid-snake-dark.svg" />
-
-</div>
-
----
-
-# 💻 Terminal
-
-```bash
-$ whoami
-piormorte
-
-$ cat focus.txt
-
-blue_team -> SOC / detection / investigation
-appsec    -> OWASP / secure coding / web security
-engineering -> Python / Linux / fullstack
-
-$ echo $STATUS
-
-LEARNING
-```
-
----
-
-# 🌐 Onde me encontrar
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yuri%20Martins-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yuri-martins-581500431/)
-
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-piormorte-C11111?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/piormorte)
-
-[![GitHub](https://img.shields.io/badge/GitHub-piormorte-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/piormorte)
-
-</div>
-
----
-
-<div align="center">
-
-### `I ship features. I just don't ship vulnerabilities with them.`
-
-<br>
-
-`Build fast · Think secure · Ship better`
+**Open to SOC Analyst, Security Analyst and IT Support roles: remote, or on-site in Europe.**
 
 </div>
