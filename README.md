@@ -37,9 +37,9 @@ Windows detection rules managed like software: every push lints, tests and conve
 
 - 12 **Sigma** rules across execution, persistence, credential access, stealth and impact, mapped to **MITRE ATT&CK v20**
 - each rule is unit-tested against attack events that must match and benign events that must not (150+ tests)
-- GitHub Actions converts the rules to **Splunk SPL** and publishes an **ATT&CK Navigator** coverage layer
+- GitHub Actions converts the rules to **Splunk SPL** and to **KQL for Microsoft Sentinel and Defender XDR**, and publishes an **ATT&CK Navigator** coverage layer
 
-`Sigma` `Detection Engineering` `pySigma` `Splunk` `GitHub Actions` `Python` `MITRE ATT&CK`
+`Sigma` `Detection Engineering` `pySigma` `Splunk` `KQL` `Microsoft Sentinel` `GitHub Actions` `Python` `MITRE ATT&CK`
 
 ### [Phishing Triage](https://github.com/piormorte/phishing-triage) · email analysis CLI
 
