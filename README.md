@@ -21,6 +21,16 @@ I learn by building: I study an attack in a lab, then write the detection for it
 
 ## 🛡️ Featured projects
 
+### [Splunk Detection Lab](https://github.com/piormorte/splunk-detection-lab) · SIEM home lab
+
+A home SOC lab: Windows telemetry goes through a **Splunk Universal Forwarder** into **Splunk**, safe attack simulations generate activity, and SPL detections catch it.
+
+- 5 detections mapped to **MITRE ATT&CK** (T1059.001, discovery T1033/T1082/T1016, T1053.005, T1547.001, T1136.001), each with triage steps and false positives
+- every rule works with **Sysmon or native Windows Security events** (4688, 4698, 4657, 4720), tested end to end on Windows 11
+- custom XML field extraction, dashboard and Docker Compose deployment; real issues hit and fixed are documented
+
+`Splunk` `SPL` `SIEM` `Windows Event Logs` `Sysmon` `MITRE ATT&CK` `Docker`
+
 ### [Mini SOC Lab](https://github.com/piormorte/mini-soc-lab) · detection engineering
 
 A SOC pipeline in Python: synthetic authentication telemetry → normalization → correlation rules → SOC web console.
@@ -51,7 +61,7 @@ Structured notes from my lab work: **76+ documented TryHackMe rooms** and 15 are
 |---|---|
 | **SOC / Blue Team** | Splunk · SIEM · log analysis · alert triage · incident response · threat intelligence · MITRE ATT&CK |
 | **Network security** | Wireshark · TCP/IP · DNS · Nmap · traffic analysis |
-| **Systems** | Linux · Windows · Active Directory basics · Bash · PowerShell |
+| **Systems** | Linux · Windows event logging and auditing · Active Directory basics · Docker · Bash · PowerShell |
 | **Offensive fundamentals** | Burp Suite · OWASP Top 10 · vulnerability assessment · CTFs in authorized labs |
 | **Development** | Python · Flask · FastAPI · TypeScript · React · Node.js · PostgreSQL · Git |
 | **Privacy** | LGPD / GDPR fundamentals |
