@@ -6,7 +6,7 @@
 
 Cybersecurity student at **FIAP** · **Top 6%** on TryHackMe · Based in Brazil, open to remote work and relocation to Europe
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yuri%20Martins-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yuri-martins-581500431/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yuri%20Martins-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yuri-martins-soc/)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-Top%206%25-C11111?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/piormorte)
 
 </div>
