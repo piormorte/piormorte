@@ -61,6 +61,25 @@ Paste an alert or a threat report; get every indicator in it checked against fiv
 
 `Threat Intelligence` `IOC Enrichment` `Python` `Splunk` `VirusTotal`
 
+### [É golpe?](https://github.com/piormorte/e-golpe) · public scam checker · [live site](https://piormorte.github.io/e-golpe/)
+
+A free page for anyone in Brazil who gets a suspicious message: paste the text, link or boleto and get the scam signs explained in plain Portuguese, with what to do next.
+
+- flags look-alike domains of banks and government services, shortened and disguised links, requests for codes or "release fees", and well-known scam scripts
+- validates **boleto** check digits and shows the receiving bank, amount and due date
+- **private by construction**: runs fully in the browser, a CSP with `connect-src 'none'` blocks every connection; never says "safe"; 63 tests in CI, including genuine bank messages that must not raise alarms
+
+`Phishing Analysis` `Security Awareness` `JavaScript` `CSP` `Privacy by design`
+
+### [Wazuh AD Detections](https://github.com/piormorte/wazuh-ad-detections) · Active Directory attack rules
+
+Wazuh rules for common **Active Directory attacks** in a domain controller's Security log, each one tested on a real Wazuh manager in CI.
+
+- 8 rules mapped to **MITRE ATT&CK**: Kerberoasting, AS-REP roasting, DCSync, SPN on user accounts, password spraying (NTLM and Kerberos), pass-the-hash logons
+- 27 cases replayed through `wazuh-logtest`, with benign look-alikes that must not fire; a mutation check proves every rule condition is tested
+
+`Wazuh` `Active Directory` `Detection Engineering` `Windows Event Logs` `MITRE ATT&CK`
+
 ### [Mini SOC Lab](https://github.com/piormorte/mini-soc-lab) · detection engineering
 
 A SOC pipeline in Python: synthetic authentication telemetry → normalization → correlation rules → SOC web console.
